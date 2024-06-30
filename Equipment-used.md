@@ -14,6 +14,6 @@ list of gear
 ![relay](https://github.com/tronba/Drinkmixer/assets/73242115/8e737e8f-dee1-485a-af4b-ccf3fc3e0e3c)
 * 18x 2-Position 3-Way DC 5V Solenoid Valve
 
-<img width="1416" alt="valves" src="https://github.com/tronba/Drinkmixer/assets/73242115/007793b5-7307-4836-86e2-e63136135ea6">
+<img width="1200" alt="valves" src="https://github.com/tronba/Drinkmixer/assets/73242115/007793b5-7307-4836-86e2-e63136135ea6">
 * ca 30m food grade tubing for air 3mm/5mm (inner/outer diameter)
 * ca 30m food grade silicone tubing for liquid 5mm/9mm (inner/outer diameter)
