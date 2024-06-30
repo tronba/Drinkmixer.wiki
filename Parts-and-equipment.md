@@ -1,8 +1,8 @@
-# Parts list and gear
-
 ## # part list Main machine
+* Metal cabinet (I used a junked industrial coffee maker).
+* 
 * 1x Raspberry Pi (3B or never)
-* 1x Load cell (I used a 4 lead 3kg sensor (from an old scale), but they can be bought separately as well.
+* 1x Load cell (I used a four-lead 3kg sensor (from an old scale), but they can also be bought separately.
 ![LoadCell](https://github.com/tronba/Drinkmixer/assets/73242115/fbf46ead-ff7e-4b29-af9e-a80f3e173ca1)
 
 * 1x Load Cell Amplifier and Converter (I used the SparkFun Qwiic Scale).
