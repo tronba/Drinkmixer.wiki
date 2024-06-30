@@ -1,4 +1,4 @@
-list of gear
+# list of gear
 
 ## # Main machine
 * 1x Raspberry Pi (3B or never)
