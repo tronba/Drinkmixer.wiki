@@ -2,5 +2,5 @@ Welcome to the Drinkmixer wiki!
 
 This wiki focuses on the construction / setup of a drinkmixer.
 
-* [[https://github.com/tronba/Drinkmixer/wiki/Concept|Concept]]
+* [[Concept|Concept]]
 * Equipment used
