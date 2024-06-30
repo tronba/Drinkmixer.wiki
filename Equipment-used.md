@@ -16,5 +16,6 @@
 
 <img width="1200" alt="valves" src="https://github.com/tronba/Drinkmixer/assets/73242115/007793b5-7307-4836-86e2-e63136135ea6">
 * ca 30m food grade tubing for air 3mm/5mm (inner/outer diameter)
+* 20 rubber stoppers 12mm/25mm (lower/upper diameter)
 
 * ca 30m food grade silicone tubing for liquid 5mm/9mm (inner/outer diameter)
