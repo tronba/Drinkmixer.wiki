@@ -1,4 +1,4 @@
-## # part list Main machine
+## # Part list - Main machine
 * Metal cabinet (I used a junked industrial coffee maker).
 * 
 * 1x Raspberry Pi (3B or never)
