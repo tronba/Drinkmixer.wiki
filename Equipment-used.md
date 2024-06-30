@@ -16,5 +16,8 @@
 ![valves2](https://github.com/tronba/Drinkmixer/assets/73242115/533793f9-1775-44ce-8ced-499398a224a7)
 * ca 30m food grade tubing for air 3mm/5mm (inner/outer diameter).
 * ca 30m food grade silicone tubing for liquid 5mm/9mm (inner/outer diameter).
+* 5x stainless steel drinking straws
+* 2x plastic Hose Joiner Tee 3-4mm diameter.
+![T](https://github.com/tronba/Drinkmixer/assets/73242115/d2cb744e-0f4e-4b83-859c-8b495a170fec)
 * 20 rubber stoppers 12mm/25mm (lower/upper diameter). 
 ![Stopper](https://github.com/tronba/Drinkmixer/assets/73242115/1971a32a-a73f-4816-a4e8-68d2a73a9004)
