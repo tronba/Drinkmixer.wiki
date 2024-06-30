@@ -7,5 +7,5 @@ list of gear
 * 3x 5v air pumps
 ![Pump](https://github.com/tronba/Drinkmixer/assets/73242115/4e18415f-2f55-4be6-89fc-265a6cb66496)
 * 5x quad 3V relay boards
+![20240630_154128 (1)](https://github.com/tronba/Drinkmixer/assets/73242115/c762a9a9-9756-450b-87ff-ca582511f06e)
 * 18x 2-Position 3-Way DC 5V Solenoid Valve
-
