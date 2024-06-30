@@ -3,4 +3,4 @@ Welcome to the Drinkmixer wiki!
 This wiki focuses on the construction / setup of a drinkmixer.
 
 * [[Concept|Concept]]
-* Equipment used
+* [[Equipment used|Equipment used]]
