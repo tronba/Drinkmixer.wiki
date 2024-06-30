@@ -21,6 +21,7 @@
 ![Stopper](https://github.com/tronba/Drinkmixer/assets/73242115/1971a32a-a73f-4816-a4e8-68d2a73a9004)
 * ca 30m food grade tubing for air 3mm/5mm (inner/outer diameter).
 * ca 30m food grade silicone tubing for liquid 5mm/9mm (inner/outer diameter).
+* ca  1m food grade tubing for air manifold 8/10mm (inner/outer diameter).
 * 5x stainless steel drinking straws
 * Mains to 12V DC converter (2A)
 * 12V DC to 5V DC converter 
