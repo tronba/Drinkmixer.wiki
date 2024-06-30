@@ -2,7 +2,7 @@
 * Metal cabinet (I used a junked industrial coffee maker).
 * A cutting board or wood is used to mount all parts.
 * 20x standoffs and screws for mounting.
-* 1x Raspberry Pi (3B or never)
+* 1x Raspberry Pi and SD card(3B or never)
 * 1x Load cell (I used a four-lead 3kg sensor (from an old scale), but they can also be bought separately.
 ![LoadCell](https://github.com/tronba/Drinkmixer/assets/73242115/fbf46ead-ff7e-4b29-af9e-a80f3e173ca1)
 
@@ -24,7 +24,11 @@
 * 5x stainless steel drinking straws
 * Mains to 12V DC converter (2A)
 * 12V DC to 5V DC converter 
-## # Gear
-* Dremel with cutting blade, for cutting the stainless steel drinking straws into the right lengths.
-* soldering iron
-* 
+* Tablet to control machine in use (can also be controlled by phone or the Raspberry Pi if this has a touch screen).
+* Local wifi (or a portable wifi router to allow raspberry pi, esp 32 and tablet to communicate.
+## # tools and gear
+* Dremel with cutting blades for cutting the stainless steel drinking straws to the right lengths and modifying the chassis.
+* soldering iron and solder.
+* Heatshrink tube.
+* 3D printer to make stopper gas through adapters and gas manifold/valve holder.
+* computer
