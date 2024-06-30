@@ -1,6 +1,6 @@
 list of gear
 
-* Main machine
+## # Main machine
 * 1x Raspberry Pi (3B or never)
 * 3x 5v air pumps
 * 5x quad 3V relay boards
