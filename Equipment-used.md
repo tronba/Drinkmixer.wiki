@@ -1,6 +1,6 @@
-# list of gear
+# Parts list and gear
 
-## # Main machine
+## # part list Main machine
 * 1x Raspberry Pi (3B or never)
 * 1x Load cell (I used a 4 lead 3kg sensor (from an old scale), but they can be bought separately as well.
 ![LoadCell](https://github.com/tronba/Drinkmixer/assets/73242115/fbf46ead-ff7e-4b29-af9e-a80f3e173ca1)
@@ -14,10 +14,16 @@
 ![relay](https://github.com/tronba/Drinkmixer/assets/73242115/8e737e8f-dee1-485a-af4b-ccf3fc3e0e3c)
 * 18x 2-Position 3-Way DC 5V Solenoid Valve.
 ![valves2](https://github.com/tronba/Drinkmixer/assets/73242115/533793f9-1775-44ce-8ced-499398a224a7)
-* ca 30m food grade tubing for air 3mm/5mm (inner/outer diameter).
-* ca 30m food grade silicone tubing for liquid 5mm/9mm (inner/outer diameter).
-* 5x stainless steel drinking straws
 * 2x plastic Hose Joiner Tee 3-4mm diameter.
 ![T](https://github.com/tronba/Drinkmixer/assets/73242115/d2cb744e-0f4e-4b83-859c-8b495a170fec)
 * 20 rubber stoppers 12mm/25mm (lower/upper diameter). 
 ![Stopper](https://github.com/tronba/Drinkmixer/assets/73242115/1971a32a-a73f-4816-a4e8-68d2a73a9004)
+* ca 30m food grade tubing for air 3mm/5mm (inner/outer diameter).
+* ca 30m food grade silicone tubing for liquid 5mm/9mm (inner/outer diameter).
+* 5x stainless steel drinking straws
+* Mains to 12V DC converter (2A)
+* 12V DC to 5V DC converter 
+## # Gear
+* Dremel with cutting blade, for cutting the stainless steel drinking straws into the right lengths.
+* soldering iron
+* 
