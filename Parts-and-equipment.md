@@ -1,6 +1,7 @@
 ## # Part list - Main machine
 * Metal cabinet (I used a junked industrial coffee maker).
-* 
+* A cutting board or wood is used to mount all parts.
+* 20x standoffs and screws for mounting.
 * 1x Raspberry Pi (3B or never)
 * 1x Load cell (I used a four-lead 3kg sensor (from an old scale), but they can also be bought separately.
 ![LoadCell](https://github.com/tronba/Drinkmixer/assets/73242115/fbf46ead-ff7e-4b29-af9e-a80f3e173ca1)
